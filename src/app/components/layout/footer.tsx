@@ -5,7 +5,7 @@ import Card from 'react-bootstrap/Card';
 
 function AppFooter() {
   const goToGithub = () => {
-    window.open("https://github.com/Tola-Kimchheng/learning-nextjs", "_blank");
+    window.open("https://github.com/Abolos/learning-next-js-basic", "_blank");
   }
   return (
     <Card className="text-center">
